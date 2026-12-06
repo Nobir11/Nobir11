@@ -21,6 +21,7 @@ I build content systems for founders, coaches and service businesses: positionin
 
 ## Tools I built
 
+- [website-audit-cli](https://github.com/Nobir11/website-audit-cli) — audit any website from the command line: 20 checks (SEO, Open Graph, links, robots.txt), scored 0–100 report, zero dependencies
 - [thread-splitter](https://github.com/Nobir11/thread-splitter) — split long text into Threads-safe and X-safe chunks, sentence-aware
 - [linkedin-text-formatter](https://github.com/Nobir11/linkedin-text-formatter) — Markdown to LinkedIn/Threads-safe plain text
 - [hook-scorer](https://github.com/Nobir11/hook-scorer) — score a social-media hook 0–100, with a breakdown and one fix
